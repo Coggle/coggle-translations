@@ -596,7 +596,8 @@ pptx-continued = (계속)
 pptx-page-of = ({ $page }/{ $pages })
 download-failed = 파일을 생성하지 못했습니다.
     .title = 클릭해서 다시 시도
-download-import-tip = <b>가져오기를 찾으세요?</b> .mm 또는 .txt 파일을 다이어그램에 끌어다 놓으면 가져올 수 있습니다! <a data-l10n-name="import-link">자세히 알아보기</a>
+download-import-file = 또는 <a data-l10n-name="import-file">.txt 또는 .mm 파일 가져오기</a>
+download-import-drop-tip = 팁: 이 파일들을 다이어그램에 끌어다 놓아도 가져올 수 있습니다. <a data-l10n-name="import-link">자세히 알아보기</a>
 
 # access control slider content
 access-readonly = 읽기 전용<br/><span data-l10n-name="tip" >보기만 허용</span>

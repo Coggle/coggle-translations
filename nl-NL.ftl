@@ -601,7 +601,8 @@ pptx-continued = (vervolg)
 pptx-page-of = ({ $page }/{ $pages })
 download-failed = Het genereren van het bestand is mislukt.
     .title = Klik om het opnieuw te proberen
-download-import-tip = <b>Op zoek naar importmogelijkheden? </b> Sleep een .mm- of .txt-bestand naar een diagram om het te importeren! <a data-l10n-name="import-link">Lees meer.</a>
+download-import-file = Of <a data-l10n-name="import-file">importeer een .txt- of .mm-bestand</a>
+download-import-drop-tip = Tip: je kunt deze bestanden ook naar je diagram slepen. <a data-l10n-name="import-link">Lees meer.</a>
 
 # inhoud van de schuifregelaar voor toegangscontrole 
 access-readonly = Alleen-lezen<br/><span data-l10n-name="tip" >Alleen bekijken toestaan</span>

@@ -595,7 +595,8 @@ pptx-continued = (tiếp theo)
 pptx-page-of = ({ $page }/{ $pages })
 download-failed = Không tạo được tệp.
     .title = Nhấp để thử lại
-download-import-tip = <b>Bạn muốn nhập dữ liệu?</b> Kéo tệp .mm hoặc .txt vào sơ đồ để nhập! <a data-l10n-name="import-link">Tìm hiểu thêm.</a>
+download-import-file = Hoặc <a data-l10n-name="import-file">nhập tệp .txt hoặc .mm</a>
+download-import-drop-tip = Mẹo: bạn cũng có thể kéo và thả các tệp này vào sơ đồ. <a data-l10n-name="import-link">Tìm hiểu thêm.</a>
 
 # access control slider content
 access-readonly = Chỉ đọc<br/><span data-l10n-name="tip" >Chỉ cho phép xem</span>

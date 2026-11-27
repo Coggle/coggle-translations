@@ -596,7 +596,8 @@ pptx-continued = (續)
 pptx-page-of = ({ $page }/{ $pages })
 download-failed = 檔案產生失敗。
     .title = 點選以重試
-download-import-tip = <b>想要匯入嗎？</b>將 .mm 或 .txt 檔案拖曳到圖表上即可匯入！<a data-l10n-name="import-link">了解更多。</a>
+download-import-file = 或者<a data-l10n-name="import-file">匯入 .txt 或 .mm 檔案</a>
+download-import-drop-tip = 提示：你也可以把這些檔案直接拖曳到圖表上匯入。<a data-l10n-name="import-link">了解更多。</a>
 
 # access control slider content
 access-readonly = 唯讀<br/><span data-l10n-name="tip" >只允許檢視</span>

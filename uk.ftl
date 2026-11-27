@@ -604,7 +604,8 @@ pptx-continued = (продовження)
 pptx-page-of = ({ $page }/{ $pages })
 download-failed = Не вдалося створити файл.
     .title = Натисніть, щоб спробувати ще раз
-download-import-tip = <b>Шукаєте імпорт?</b> Перетягніть файл .mm або .txt на діаграму, щоб імпортувати його! <a data-l10n-name="import-link">Докладніше.</a>
+download-import-file = Або <a data-l10n-name="import-file">імпортуйте файл .txt чи .mm</a>
+download-import-drop-tip = Порада: ці файли також можна перетягнути просто на діаграму. <a data-l10n-name="import-link">Докладніше.</a>
 
 # access control slider content
 access-readonly = Лише читання<br/><span data-l10n-name="tip" >Дозволити лише перегляд</span>

@@ -596,7 +596,8 @@ pptx-continued = (続き)
 pptx-page-of = ({ $page }/{ $pages })
 download-failed = ファイルを作成できませんでした。
     .title = クリックして再試行
-download-import-tip = <b>インポートをお探しですか？</b> .mm または .txt ファイルをダイアグラムにドラッグするとインポートできます！<a data-l10n-name="import-link">詳しくはこちら</a>
+download-import-file = または<a data-l10n-name="import-file">.txt または .mm ファイルをインポート</a>
+download-import-drop-tip = ヒント：これらのファイルはダイアグラムにドラッグ＆ドロップしてもインポートできます。<a data-l10n-name="import-link">詳しくはこちら</a>
 
 # access control slider content
 access-readonly = 閲覧のみ<br/><span data-l10n-name="tip" >表示のみを許可</span>

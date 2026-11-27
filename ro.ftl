@@ -600,7 +600,8 @@ pptx-continued = (continuare)
 pptx-page-of = ({ $page }/{ $pages })
 download-failed = Generarea fișierului a eșuat.
     .title = Dă clic pentru a reîncerca
-download-import-tip = <b>Cauți importuri?</b> Trage un fișier .mm sau .txt pe o diagramă pentru a-l importa! <a data-l10n-name="import-link">Citește mai mult.</a>
+download-import-file = Sau <a data-l10n-name="import-file">importă un fișier .txt sau .mm</a>
+download-import-drop-tip = Sfat: poți și să tragi aceste fișiere direct pe diagramă. <a data-l10n-name="import-link">Citește mai mult.</a>
 
 # access control slider content 
 access-readonly = Doar citire<br/><span data-l10n-name="tip" >Permite-le doar să vizualizeze</span>

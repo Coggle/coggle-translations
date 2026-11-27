@@ -599,7 +599,8 @@ pptx-continued = (जारी)
 pptx-page-of = ({ $page }/{ $pages })
 download-failed = फाइल बनाउन सकिएन।
     .title = फेरि प्रयास गर्न क्लिक गर्नुहोस्
-download-import-tip = <b>आयात गर्न खोज्दै हुनुहुन्छ?</b> आयात गर्न .mm वा .txt फाइललाई रेखाचित्रमा तानेर छोड्नुहोस्! <a data-l10n-name="import-link">थप पढ्नुहोस्।</a>
+download-import-file = वा <a data-l10n-name="import-file">.txt वा .mm फाइल आयात गर्नुहोस्</a>
+download-import-drop-tip = सुझाव: यी फाइलहरूलाई रेखाचित्रमा तानेर छोडेर पनि आयात गर्न सकिन्छ। <a data-l10n-name="import-link">थप पढ्नुहोस्।</a>
 
 # access control slider content
 access-readonly = पढ्न मात्र<br/><span data-l10n-name="tip" >हेर्न मात्र दिनुहोस्</span>
