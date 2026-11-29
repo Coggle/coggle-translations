@@ -853,9 +853,9 @@ login-workschool-a = Sim, você pode usar qualquer conta Microsoft, incluindo co
 
 login-otherlogin-q = Posso usar outro provedor de autenticação para acessar o Coggle?
 login-otherlogin-a-p1 = Atualmente, oferecemos suporte a login com Google, Microsoft, Apple e e-mail para contas pessoais.
-login-otherlogin-a-p2 = Oferecemos suporte a <a data-l10n-name="saml">login SAML 2.0</a> para Organizações Coggle e,
-    se você tiver interesse em hospedar sua própria versão do Coggle com login via Active Directory, entre em
-    contato com nossa <a data-l10n-name="email">equipe de vendas corporativas</a>.
+login-otherlogin-a-p2 = Oferecemos suporte a <a data-l10n-name="saml">login SAML 2.0</a> para Organizações Coggle,
+    para que você possa usar seu próprio provedor de identidade. Para licenças para toda a organização ou
+    preços personalizados, entre em contato com nossa <a data-l10n-name="email">equipe de vendas corporativas</a>.
 
 login-help = Onde posso obter ajuda ou suporte?
 login-help-a = Visite nossa base de conhecimento em <a data-l10n-name='help'>coggle.help</a> para conferir diversos guias ilustrados ou envie um e-mail para <a data-l10n-name="email">hello@coggle.it</a>.

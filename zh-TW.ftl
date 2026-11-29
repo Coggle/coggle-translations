@@ -850,9 +850,7 @@ login-workschool-a = 可以，你可以使用任何 Microsoft 帳號，包括個
 
 login-otherlogin-q = 我可以用其他驗證服務存取 Coggle 嗎？
 login-otherlogin-a-p1 = 個人帳號目前支援使用 Google、Microsoft、Apple 和電子郵件登入。
-login-otherlogin-a-p2 = Coggle Organizations 支援 <a data-l10n-name="saml">SAML 2.0 登入</a>，
-    如果你有興趣自行架設使用 Active Directory 登入的 Coggle，
-    請聯絡我們的<a data-l10n-name="email">企業銷售信箱</a>。
+login-otherlogin-a-p2 = Coggle Organizations 支援 <a data-l10n-name="saml">SAML 2.0 登入</a>，你可以使用自己的身分識別提供者。如需全組織授權或客製化價格，請聯絡我們的<a data-l10n-name="email">企業銷售信箱</a>。
 
 login-help = 哪裡可以取得說明或支援？
 login-help-a = 歡迎造訪我們的知識庫 <a data-l10n-name='help'>coggle.help</a>，裡面有許多圖文指南，或寫信到 <a data-l10n-name="email">hello@coggle.it</a>。

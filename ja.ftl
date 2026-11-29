@@ -850,9 +850,7 @@ login-workschool-a = はい、個人アカウント（旧 Windows Live）も、�
 
 login-otherlogin-q = ほかの認証プロバイダーで Coggle にアクセスできますか？
 login-otherlogin-a-p1 = 現在、個人アカウントでは Google、Microsoft、Apple、メールでのログインに対応しています。
-login-otherlogin-a-p2 = Coggle Organizations では <a data-l10n-name="saml">SAML 2.0 ログイン</a>に対応しています。
-    Active Directory ログインで独自に Coggle をホストしたい場合は、
-    <a data-l10n-name="email">法人営業窓口</a>までご連絡ください。
+login-otherlogin-a-p2 = Coggle Organizations では <a data-l10n-name="saml">SAML 2.0 ログイン</a>に対応しているため、自社の ID プロバイダーをご利用いただけます。サイトライセンスや個別料金については、<a data-l10n-name="email">法人営業窓口</a>までご連絡ください。
 
 login-help = ヘルプやサポートはどこで受けられますか？
 login-help-a = 図解ガイドが豊富なナレッジベース <a data-l10n-name='help'>coggle.help</a> をご覧いただくか、<a data-l10n-name="email">hello@coggle.it</a> までメールでお問い合わせください。

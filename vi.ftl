@@ -850,8 +850,8 @@ login-workschool-a = Có, bạn có thể dùng mọi tài khoản Microsoft, c�
 login-otherlogin-q = Tôi có thể dùng nhà cung cấp xác thực khác để truy cập Coggle không?
 login-otherlogin-a-p1 = Hiện chúng tôi hỗ trợ đăng nhập bằng Google, Microsoft, Apple và email cho tài khoản cá nhân.
 login-otherlogin-a-p2 = Chúng tôi hỗ trợ <a data-l10n-name="saml">đăng nhập SAML 2.0</a> cho Coggle Organizations,
-    và nếu bạn muốn tự lưu trữ phiên bản Coggle riêng với đăng nhập Active Directory, hãy liên hệ
-    <a data-l10n-name="email">bộ phận kinh doanh doanh nghiệp</a> của chúng tôi.
+    để bạn có thể dùng nhà cung cấp danh tính của riêng mình. Để mua giấy phép cho toàn tổ chức hoặc nhận
+    báo giá riêng, hãy liên hệ <a data-l10n-name="email">bộ phận kinh doanh doanh nghiệp</a> của chúng tôi.
 
 login-help = Tôi có thể nhận trợ giúp hoặc hỗ trợ ở đâu?
 login-help-a = Hãy ghé kho kiến thức của chúng tôi tại <a data-l10n-name='help'>coggle.help</a> để xem nhiều hướng dẫn có minh họa, hoặc gửi email cho chúng tôi tại <a data-l10n-name="email">hello@coggle.it</a>.

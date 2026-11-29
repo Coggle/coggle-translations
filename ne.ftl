@@ -855,8 +855,8 @@ login-workschool-a = सक्नुहुन्छ, तपाईं कुन�
 login-otherlogin-q = के म Coggle पहुँच गर्न अर्को प्रमाणीकरण प्रदायक प्रयोग गर्न सक्छु?
 login-otherlogin-a-p1 = हाल हामी व्यक्तिगत खाताहरूका लागि Google, Microsoft, Apple र इमेल लग इन समर्थन गर्छौं।
 login-otherlogin-a-p2 = हामी Coggle Organizations का लागि <a data-l10n-name="saml">SAML 2.0 लग इन</a> समर्थन गर्छौं,
-    र यदि तपाईं Active Directory लग इनसहित Coggle को आफ्नै संस्करण होस्ट गर्न इच्छुक हुनुहुन्छ भने
-    हाम्रो <a data-l10n-name="email">उद्यम बिक्री ठेगाना</a> मा सम्पर्क गर्नुहोस्।
+    त्यसैले तपाईं आफ्नै पहिचान प्रदायक प्रयोग गर्न सक्नुहुन्छ। सम्पूर्ण संस्थाका लागि लाइसेन्स वा
+    अनुकूल मूल्यका लागि हाम्रो <a data-l10n-name="email">उद्यम बिक्री ठेगाना</a> मा सम्पर्क गर्नुहोस्।
 
 login-help = मद्दत वा सहयोग कहाँ पाउन सकिन्छ?
 login-help-a = धेरै सचित्र गाइडहरूका लागि <a data-l10n-name='help'>coggle.help</a> मा हाम्रो ज्ञानकोश हेर्नुहोस्, वा <a data-l10n-name="email">hello@coggle.it</a> मा इमेल गर्नुहोस्।

@@ -849,8 +849,8 @@ login-workschool-a = 네, 개인 계정(이전 Windows Live)은 물론
 
 login-otherlogin-q = 다른 인증 공급자로 Coggle에 접근할 수 있나요?
 login-otherlogin-a-p1 = 현재 개인 계정은 Google, Microsoft, Apple, 이메일 로그인을 지원합니다.
-login-otherlogin-a-p2 = Coggle Organizations에서는 <a data-l10n-name="saml">SAML 2.0 로그인</a>을 지원하며,
-    Active Directory 로그인으로 자체 Coggle을 호스팅하는 데 관심이 있다면
+login-otherlogin-a-p2 = Coggle Organizations에서는 <a data-l10n-name="saml">SAML 2.0 로그인</a>을 지원하므로
+    자체 ID 공급자를 사용할 수 있습니다. 사이트 라이선스나 맞춤 요금에 관해서는
     <a data-l10n-name="email">기업 영업팀</a>으로 문의하세요.
 
 login-help = 도움이나 지원은 어디서 받을 수 있나요?
