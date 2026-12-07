@@ -433,6 +433,31 @@ me-security-rename = redenumește
 me-security-save = salvează
 me-security-delete-pk = Ștergi cheia de acces?
 me-security-yesdel = da, șterge
+me-security-dbsc-title = Sesiuni legate de dispozitiv
+me-security-browser-protected = <b>Acest browser este protejat.</b> Sesiunea sa este legată de acest dispozitiv.
+me-security-browser-unprotected = <b>Acest browser nu este protejat.</b> Este posibil să nu accepte sesiuni legate de dispozitiv. Browserele care le acceptă sunt protejate automat.
+me-security-browser-expires = Va trebui să te autentifici din nou la ora {$time}.
+me-security-this-browser = Acest browser
+me-security-session-details = Autentificare: {$created}, ultima utilizare: {$last_used}
+me-security-browser-on = {$browser} pe {$os}
+me-security-unknown-browser = Browser necunoscut
+me-security-devices-listed = Aici sunt afișate doar browserele protejate.
+me-security-devices-none = Aici sunt afișate doar browserele protejate, iar tu nu ești autentificat(ă) în niciunul dintre ele.
+me-security-sessions-failed = Dispozitivele tale nu au putut fi încărcate. Reîncarcă pagina pentru a încerca din nou.
+me-security-require-label = Solicită sesiuni legate de dispozitiv:
+me-security-require = Asta înseamnă că, dacă te autentifici folosind un browser care nu poate fi protejat, sesiunea ta va fi limitată la câteva minute, după care va trebui să te autentifici din nou. De asemenea, dezactivează accesul la contul tău pentru aplicațiile terțe și MCP. Recomandat doar dacă folosești întotdeauna Coggle pe dispozitive acceptate.
+me-security-require-confirm = Când activezi această opțiune:
+me-security-require-confirm-others = Vei fi deconectat(ă) din toate celelalte browsere și dispozitive.
+me-security-require-confirm-apps = Coggle va funcționa doar în browser: MCP și orice alte aplicații conectate la contul tău nu vor mai funcționa și nu vor putea fi conectate din nou cât timp această opțiune este activă.
+me-security-require-confirm-unsupported = În browserele fără sesiuni legate de dispozitiv (în prezent Safari, Firefox și Chrome pe unele platforme) va trebui să te autentifici la fiecare 10 minute.
+me-security-require-confirm-this = <b>Acest browser nu este protejat</b>, așa că va fi deconectat la 10 minute după ultima ta autentificare.
+me-security-require-turn-on = Activează
+me-security-require-cancel = Anulează
+me-security-require-reauth = Pentru a face acest lucru, trebuie să te fi autentificat recent. Te rugăm să <a data-l10n-name='signin'>te autentifici din nou</a>.
+me-security-require-off-note = Dacă această opțiune este dezactivată, îți vom trimite un e-mail ca să te anunțăm.
+me-security-logout-others = Deconectează doar celelalte sesiuni
+me-security-logged-out-others = Ai fost deconectat(ă) din toate celelalte sesiuni.
+me-security-request-failed = Cererea a eșuat, te rugăm să încerci din nou.
 me-appearance-title = Aspectul interfeței
 appear-light = Luminos
 appear-dark = Întunecat
@@ -621,6 +646,14 @@ readonly-warning = Nu poți edita această diagramă. <div data-l10n-name="sugge
 websocket-offline = Schimbările în timp real sunt indisponibile din cauza rețelei. <a data-l10n-name='helpfix'>Mai multe informații</a>
 
 disconnect-warning = <b>Conexiune pierdută</b>: S-ar putea ca schimbările să nu se salveze
+
+session-signed-out-signin = <b>Nu mai ești autentificat(ă).</b> <a data-l10n-name='signin'>Autentifică-te din nou</a> sau <a data-l10n-name='reload'>reîncarcă pagina</a> pentru a continua.
+session-signed-out-signin-unsaved = <b>Nu mai ești autentificat(ă).</b> <a data-l10n-name='signin'>Autentifică-te din nou</a> sau <a data-l10n-name='reload'>reîncarcă pagina</a> pentru a continua. Modificările nesalvate vor fi restaurate când te autentifici din nou.
+session-signed-in = <b>Te-ai autentificat după ce ai deschis această pagină.</b> <a data-l10n-name='reload'>Reîncarcă pagina</a> pentru a continua.
+session-other-account = <b>Acum ești autentificat(ă) cu alt cont.</b> <a data-l10n-name='reload'>Reîncarcă pagina</a> pentru a trece la acesta.
+session-other-account-unsaved = <b>Acum ești autentificat(ă) cu alt cont.</b> <a data-l10n-name='reload'>Reîncarcă pagina</a> pentru a trece la acesta. Modificările nesalvate vor fi restaurate când te autentifici din nou.
+dbsc-unbound-banner = Acest browser nu acceptă sesiuni legate de dispozitiv, așa că va trebui să te autentifici din nou la fiecare 10 minute. <a data-l10n-name='settings'>Setări de securitate</a>
+dbsc-expiring-banner = Vei fi deconectat(ă) în mai puțin de 2 minute. <a data-l10n-name='signin'>Autentifică-te din nou</a> pentru a continua să lucrezi.
 
 banner-undo-warning = Nu mai există acțiuni de anulat!
 banner-redo-warning = Nu mai există acțiuni de refăcut!

@@ -436,6 +436,31 @@ me-security-rename = zmień nazwę
 me-security-save = zapisz
 me-security-delete-pk = Usunąć klucz dostępu?
 me-security-yesdel = tak, usuń
+me-security-dbsc-title = Sesje powiązane z urządzeniem
+me-security-browser-protected = <b>Ta przeglądarka jest chroniona.</b> Jej sesja jest powiązana z tym urządzeniem.
+me-security-browser-unprotected = <b>Ta przeglądarka nie jest chroniona.</b> Może nie obsługiwać sesji powiązanych z urządzeniem. Przeglądarki, które je obsługują, są chronione automatycznie.
+me-security-browser-expires = Ponowne zalogowanie będzie konieczne o {$time}.
+me-security-this-browser = Ta przeglądarka
+me-security-session-details = Zalogowano: {$created}, ostatnie użycie: {$last_used}
+me-security-browser-on = {$browser} w systemie {$os}
+me-security-unknown-browser = Nieznana przeglądarka
+me-security-devices-listed = Wyświetlane są tu tylko chronione przeglądarki.
+me-security-devices-none = Wyświetlane są tu tylko chronione przeglądarki, a nie masz aktywnej sesji w żadnej z nich.
+me-security-sessions-failed = Nie udało się wczytać Twoich urządzeń. Odśwież stronę, aby spróbować ponownie.
+me-security-require-label = Wymagaj sesji powiązanych z urządzeniem:
+me-security-require = Oznacza to, że jeśli zalogujesz się w przeglądarce, której nie można chronić, Twoja sesja będzie ograniczona do kilku minut, a potem trzeba będzie zalogować się ponownie. Wyłącza to również dostęp do Twojego konta dla aplikacji innych firm i MCP. Zalecane tylko wtedy, gdy zawsze korzystasz z Coggle na obsługiwanych urządzeniach.
+me-security-require-confirm = Po włączeniu tej opcji:
+me-security-require-confirm-others = Nastąpi wylogowanie ze wszystkich innych przeglądarek i urządzeń.
+me-security-require-confirm-apps = Coggle będzie działać tylko w przeglądarce: MCP i wszelkie inne aplikacje połączone z Twoim kontem przestaną działać i nie będzie można połączyć ich ponownie, dopóki ta opcja jest włączona.
+me-security-require-confirm-unsupported = W przeglądarkach bez sesji powiązanych z urządzeniem (obecnie Safari, Firefox i Chrome na niektórych platformach) trzeba będzie logować się co 10 minut.
+me-security-require-confirm-this = <b>Ta przeglądarka nie jest chroniona</b>, więc nastąpi w niej wylogowanie 10 minut po ostatnim zalogowaniu.
+me-security-require-turn-on = Włącz
+me-security-require-cancel = Anuluj
+me-security-require-reauth = Ta czynność wymaga niedawnego zalogowania się. <a data-l10n-name='signin'>Zaloguj się ponownie</a>.
+me-security-require-off-note = Jeśli ta opcja zostanie wyłączona, wyślemy Ci e-mail z powiadomieniem.
+me-security-logout-others = Wyloguj tylko z innych sesji
+me-security-logged-out-others = Wylogowano ze wszystkich pozostałych sesji.
+me-security-request-failed = Żądanie nie powiodło się, spróbuj ponownie.
 
 # /me/appearance
 me-appearance-title = Wygląd interfejsu
@@ -626,6 +651,14 @@ readonly-warning = Nie możesz edytować tego diagramu. <div data-l10n-name="sug
 websocket-offline = Zmiany w czasie rzeczywistym są niedostępne z powodu problemów z siecią. <a data-l10n-name='helpfix'>Więcej informacji</a>
 
 disconnect-warning = <b>Utracono połączenie</b>: zmiany mogą nie zostać zapisane
+
+session-signed-out-signin = <b>Wylogowano.</b> <a data-l10n-name='signin'>Zaloguj się ponownie</a> lub <a data-l10n-name='reload'>odśwież stronę</a>, aby kontynuować.
+session-signed-out-signin-unsaved = <b>Wylogowano.</b> <a data-l10n-name='signin'>Zaloguj się ponownie</a> lub <a data-l10n-name='reload'>odśwież stronę</a>, aby kontynuować. Niezapisane zmiany zostaną przywrócone po ponownym zalogowaniu.
+session-signed-in = <b>Zalogowano po otwarciu tej strony.</b> <a data-l10n-name='reload'>Odśwież stronę</a>, aby kontynuować.
+session-other-account = <b>Zalogowano na inne konto.</b> <a data-l10n-name='reload'>Odśwież stronę</a>, aby się na nie przełączyć.
+session-other-account-unsaved = <b>Zalogowano na inne konto.</b> <a data-l10n-name='reload'>Odśwież stronę</a>, aby się na nie przełączyć. Niezapisane zmiany zostaną przywrócone po ponownym zalogowaniu.
+dbsc-unbound-banner = Ta przeglądarka nie obsługuje sesji powiązanych z urządzeniem, więc co 10 minut trzeba będzie logować się ponownie. <a data-l10n-name='settings'>Ustawienia bezpieczeństwa</a>
+dbsc-expiring-banner = Za mniej niż 2 minuty nastąpi wylogowanie. <a data-l10n-name='signin'>Zaloguj się ponownie</a>, aby kontynuować pracę.
 
 banner-undo-warning = Nie ma już czego cofać!
 banner-redo-warning = Nie ma już czego ponawiać!

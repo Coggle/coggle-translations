@@ -432,6 +432,31 @@ me-security-rename = hernoemen
 me-security-save = opslaan
 me-security-delete-pk = Toegangssleutel verwijderen?
 me-security-yesdel = ja, verwijder
+me-security-dbsc-title = Apparaatgebonden sessies
+me-security-browser-protected = <b>Deze browser is beveiligd.</b> De sessie is gekoppeld aan dit apparaat.
+me-security-browser-unprotected = <b>Deze browser is niet beveiligd.</b> Mogelijk ondersteunt hij geen apparaatgebonden sessies. Browsers die dat wel doen, worden automatisch beveiligd.
+me-security-browser-expires = Je moet om {$time} opnieuw inloggen.
+me-security-this-browser = Deze browser
+me-security-session-details = Ingelogd op {$created}, laatst gebruikt: {$last_used}
+me-security-browser-on = {$browser} op {$os}
+me-security-unknown-browser = Onbekende browser
+me-security-devices-listed = Hier worden alleen beveiligde browsers weergegeven.
+me-security-devices-none = Hier worden alleen beveiligde browsers weergegeven, en je bent in geen enkele daarvan ingelogd.
+me-security-sessions-failed = Je apparaten konden niet worden geladen. Herlaad de pagina om het opnieuw te proberen.
+me-security-require-label = Apparaatgebonden sessies vereisen:
+me-security-require = Dit betekent dat als je inlogt met een browser die niet beveiligd kan worden, je sessie beperkt is tot een paar minuten, waarna je opnieuw moet inloggen. Ook hebben apps van derden en MCP dan geen toegang meer tot je account. Alleen aan te raden als je Coggle altijd op ondersteunde apparaten gebruikt.
+me-security-require-confirm = Wanneer je dit inschakelt:
+me-security-require-confirm-others = Je wordt uitgelogd in alle andere browsers en op alle andere apparaten.
+me-security-require-confirm-apps = Coggle werkt alleen nog in de browser: MCP en alle andere apps die aan je account zijn gekoppeld, werken niet meer en kunnen niet opnieuw worden gekoppeld zolang dit is ingeschakeld.
+me-security-require-confirm-unsupported = In browsers zonder apparaatgebonden sessies (momenteel Safari, Firefox en Chrome op sommige platforms) moet je elke 10 minuten inloggen.
+me-security-require-confirm-this = <b>Deze browser is niet beveiligd</b>, dus je wordt hier 10 minuten nadat je voor het laatst bent ingelogd uitgelogd.
+me-security-require-turn-on = Inschakelen
+me-security-require-cancel = Annuleren
+me-security-require-reauth = Hiervoor moet je recent zijn ingelogd. <a data-l10n-name='signin'>Log opnieuw in</a>.
+me-security-require-off-note = Als dit wordt uitgeschakeld, sturen we je een e-mail om je dat te laten weten.
+me-security-logout-others = Alleen andere sessies uitloggen
+me-security-logged-out-others = Je bent uitgelogd bij al je andere sessies.
+me-security-request-failed = Verzoek mislukt, probeer het opnieuw.
 
 # /me/appearance
 me-appearance-title = Interface Weergave
@@ -622,6 +647,14 @@ readonly-warning = Je kunt dit diagram niet bewerken. <div data-l10n-name="sugge
 websocket-offline = Real-time wijzigingen zijn niet beschikbaar vanwege het netwerk. <a data-l10n-name='helpfix'>Meer informatie</a>
 
 disconnect-warning = <b>Verbinding verbroken</b>: Wijzigingen worden mogelijk niet opgeslagen
+
+session-signed-out-signin = <b>Je bent niet meer ingelogd.</b> <a data-l10n-name='signin'>Log opnieuw in</a> of <a data-l10n-name='reload'>herlaad de pagina</a> om verder te gaan.
+session-signed-out-signin-unsaved = <b>Je bent niet meer ingelogd.</b> <a data-l10n-name='signin'>Log opnieuw in</a> of <a data-l10n-name='reload'>herlaad de pagina</a> om verder te gaan. Niet-opgeslagen wijzigingen worden hersteld zodra je weer inlogt.
+session-signed-in = <b>Je bent ingelogd nadat je deze pagina hebt geopend.</b> <a data-l10n-name='reload'>Herlaad de pagina</a> om verder te gaan.
+session-other-account = <b>Je bent nu ingelogd met een ander account.</b> <a data-l10n-name='reload'>Herlaad de pagina</a> om naar dat account over te schakelen.
+session-other-account-unsaved = <b>Je bent nu ingelogd met een ander account.</b> <a data-l10n-name='reload'>Herlaad de pagina</a> om naar dat account over te schakelen. Niet-opgeslagen wijzigingen worden hersteld zodra je weer inlogt.
+dbsc-unbound-banner = Deze browser ondersteunt geen apparaatgebonden sessies, dus je moet elke 10 minuten opnieuw inloggen. <a data-l10n-name='settings'>Beveiligingsinstellingen</a>
+dbsc-expiring-banner = Je wordt over minder dan 2 minuten uitgelogd. <a data-l10n-name='signin'>Log opnieuw in</a> om door te werken.
 
 banner-undo-warning = Niets meer om ongedaan te maken!
 banner-redo-warning = Niets meer om opnieuw uit te voeren!

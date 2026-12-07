@@ -445,6 +445,31 @@ me-security-rename = rename
 me-security-save = save
 me-security-delete-pk = Delete passkey?
 me-security-yesdel = yes, delete
+me-security-dbsc-title = Device-bound Sessions
+me-security-browser-protected = <b>This browser is protected.</b> Its session is tied to this device.
+me-security-browser-unprotected = <b>This browser isn't protected.</b> It may not support device-bound sessions. Browsers that do are protected automatically.
+me-security-browser-expires = You'll need to sign in again at {$time}.
+me-security-this-browser = This browser
+me-security-session-details = Signed in {$created}, last used {$last_used}
+me-security-browser-on = {$browser} on {$os}
+me-security-unknown-browser = Unknown browser
+me-security-devices-listed = Only protected browsers are listed here.
+me-security-devices-none = Only protected browsers are listed here, and you aren't signed in on any.
+me-security-sessions-failed = Your devices could not be loaded. Please reload to try again.
+me-security-require-label = Require device-bound sessions:
+me-security-require = This means that if you sign in using a browser that can't be protected your session will be limited to a few minutes, then you will have to sign in again. It also disables access to your account by third-party apps and MCP. Only advised if you always use Coggle on devices that are supported.
+me-security-require-confirm = When you turn this on:
+me-security-require-confirm-others = You'll be signed out in every other browser and device.
+me-security-require-confirm-apps = Coggle will only work in the browser: MCP and any other apps connected to your account will stop working, and can't be connected again while this is on.
+me-security-require-confirm-unsupported = Browsers without device-bound sessions (currently Safari, Firefox, and Chrome on some platforms) will need you to sign in every 10 minutes.
+me-security-require-confirm-this = <b>This browser isn't protected</b>, so it will be signed out 10 minutes after you last signed in.
+me-security-require-turn-on = Turn on
+me-security-require-cancel = Cancel
+me-security-require-reauth = To do this, you need to have signed in recently. Please <a data-l10n-name='signin'>sign in again</a>.
+me-security-require-off-note = If this is turned off, we'll send an email to let you know.
+me-security-logout-others = Log out other sessions only
+me-security-logged-out-others = You've been logged out of all your other sessions.
+me-security-request-failed = Request failed, please try again.
 
 # /me/appearance
 me-appearance-title = Interface Appearance
@@ -635,6 +660,14 @@ readonly-warning = You cannot edit this diagram. <div data-l10n-name="suggestion
 websocket-offline = Real-time changes are unavailable due to the network. <a data-l10n-name='helpfix'>More information</a>
 
 disconnect-warning = <b>Connection lost</b>: Changes may not be saved
+
+session-signed-out-signin = <b>You're no longer signed in.</b> <a data-l10n-name='signin'>Sign in again</a> or <a data-l10n-name='reload'>reload</a> to continue.
+session-signed-out-signin-unsaved = <b>You're no longer signed in.</b> <a data-l10n-name='signin'>Sign in again</a> or <a data-l10n-name='reload'>reload</a> to continue. Unsaved changes will be restored when you sign back in.
+session-signed-in = <b>You've signed in since opening this page.</b> <a data-l10n-name='reload'>Reload</a> to continue.
+session-other-account = <b>You're now signed in to a different account.</b> <a data-l10n-name='reload'>Reload</a> to switch to it.
+session-other-account-unsaved = <b>You're now signed in to a different account.</b> <a data-l10n-name='reload'>Reload</a> to switch to it. Unsaved changes will be restored when you sign back in.
+dbsc-unbound-banner = This browser doesn't support device-bound sessions, so you'll need to sign in again every 10 minutes. <a data-l10n-name='settings'>Security settings</a>
+dbsc-expiring-banner = You'll be signed out in under 2 minutes. <a data-l10n-name='signin'>Sign in again</a> to keep working.
 
 banner-undo-warning = Nothing more to undo!
 banner-redo-warning = Nothing more to redo!

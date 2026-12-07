@@ -430,6 +430,31 @@ me-security-rename = नाम बदल्नुहोस्
 me-security-save = सुरक्षित गर्नुहोस्
 me-security-delete-pk = पासकी मेटाउने?
 me-security-yesdel = हो, मेटाउनुहोस्
+me-security-dbsc-title = उपकरणसँग बाँधिएका सत्रहरू
+me-security-browser-protected = <b>यो ब्राउजर सुरक्षित छ।</b> यसको सत्र यो उपकरणसँग बाँधिएको छ।
+me-security-browser-unprotected = <b>यो ब्राउजर सुरक्षित छैन।</b> यसले उपकरणसँग बाँधिएका सत्रहरू समर्थन नगर्न सक्छ। समर्थन गर्ने ब्राउजरहरू स्वचालित रूपमा सुरक्षित हुन्छन्।
+me-security-browser-expires = तपाईंले {$time} मा फेरि लग इन गर्नुपर्नेछ।
+me-security-this-browser = यो ब्राउजर
+me-security-session-details = लग इन: {$created}, अन्तिम प्रयोग: {$last_used}
+me-security-browser-on = {$os} मा {$browser}
+me-security-unknown-browser = अज्ञात ब्राउजर
+me-security-devices-listed = यहाँ सुरक्षित ब्राउजरहरू मात्र सूचीबद्ध छन्।
+me-security-devices-none = यहाँ सुरक्षित ब्राउजरहरू मात्र सूचीबद्ध छन्, र तपाईं कुनै पनि सुरक्षित ब्राउजरमा लग इन हुनुहुन्न।
+me-security-sessions-failed = तपाईंका उपकरणहरू लोड गर्न सकिएन। फेरि प्रयास गर्न कृपया पृष्ठ रिलोड गर्नुहोस्।
+me-security-require-label = उपकरणसँग बाँधिएका सत्रहरू अनिवार्य गर्नुहोस्:
+me-security-require = यसको अर्थ, सुरक्षित गर्न नसकिने ब्राउजरबाट लग इन गर्दा तपाईंको सत्र केही मिनेटमा सीमित हुनेछ, त्यसपछि तपाईंले फेरि लग इन गर्नुपर्नेछ। यसले तेस्रो पक्षका एपहरू र MCP बाट तपाईंको खातामा पहुँच पनि बन्द गर्छ। तपाईं सधैं समर्थित उपकरणहरूमा मात्र Coggle प्रयोग गर्नुहुन्छ भने मात्र यो सिफारिस गरिन्छ।
+me-security-require-confirm = यो सक्रिय गर्दा:
+me-security-require-confirm-others = तपाईं अन्य सबै ब्राउजर र उपकरणहरूबाट लग आउट हुनुहुनेछ।
+me-security-require-confirm-apps = Coggle ब्राउजरमा मात्र चल्नेछ: MCP र तपाईंको खातामा जोडिएका अन्य सबै एपहरूले काम गर्न छोड्नेछन्, र यो सक्रिय रहुन्जेल तिनीहरूलाई फेरि जोड्न सकिँदैन।
+me-security-require-confirm-unsupported = उपकरणसँग बाँधिएका सत्रहरू समर्थन नगर्ने ब्राउजरहरूमा (हाल Safari, Firefox, र केही प्लेटफर्महरूमा Chrome) तपाईंले हरेक १० मिनेटमा लग इन गर्नुपर्नेछ।
+me-security-require-confirm-this = <b>यो ब्राउजर सुरक्षित छैन</b>, त्यसैले तपाईंले अन्तिम पटक लग इन गरेको १० मिनेटपछि यो लग आउट हुनेछ।
+me-security-require-turn-on = सक्रिय गर्नुहोस्
+me-security-require-cancel = रद्द गर्नुहोस्
+me-security-require-reauth = यो गर्न, तपाईंले हालसालै लग इन गरेको हुनुपर्छ। कृपया <a data-l10n-name='signin'>फेरि लग इन गर्नुहोस्</a>।
+me-security-require-off-note = यो बन्द गरिएमा, हामी तपाईंलाई इमेल पठाएर जानकारी दिनेछौं।
+me-security-logout-others = अन्य सत्रहरूबाट मात्र लग आउट गर्नुहोस्
+me-security-logged-out-others = तपाईं आफ्ना अन्य सबै सत्रहरूबाट लग आउट हुनुभयो।
+me-security-request-failed = अनुरोध असफल भयो, कृपया फेरि प्रयास गर्नुहोस्।
 
 # /me/appearance
 me-appearance-title = इन्टरफेसको रूप
@@ -620,6 +645,14 @@ readonly-warning = तपाईं यो रेखाचित्र सम्�
 websocket-offline = नेटवर्कका कारण वास्तविक-समयका परिवर्तनहरू उपलब्ध छैनन्। <a data-l10n-name='helpfix'>थप जानकारी</a>
 
 disconnect-warning = <b>जडान टुट्यो</b>: परिवर्तनहरू सुरक्षित नहुन सक्छन्
+
+session-signed-out-signin = <b>तपाईं अब लग इन हुनुहुन्न।</b> जारी राख्न <a data-l10n-name='signin'>फेरि लग इन गर्नुहोस्</a> वा <a data-l10n-name='reload'>पृष्ठ रिलोड गर्नुहोस्</a>।
+session-signed-out-signin-unsaved = <b>तपाईं अब लग इन हुनुहुन्न।</b> जारी राख्न <a data-l10n-name='signin'>फेरि लग इन गर्नुहोस्</a> वा <a data-l10n-name='reload'>पृष्ठ रिलोड गर्नुहोस्</a>। तपाईंले फेरि लग इन गर्दा सुरक्षित नगरिएका परिवर्तनहरू पुनर्स्थापित हुनेछन्।
+session-signed-in = <b>यो पृष्ठ खोलेपछि तपाईंले लग इन गर्नुभयो।</b> जारी राख्न <a data-l10n-name='reload'>पृष्ठ रिलोड गर्नुहोस्</a>।
+session-other-account = <b>तपाईं अहिले अर्को खातामा लग इन हुनुहुन्छ।</b> त्यो खातामा जान <a data-l10n-name='reload'>पृष्ठ रिलोड गर्नुहोस्</a>।
+session-other-account-unsaved = <b>तपाईं अहिले अर्को खातामा लग इन हुनुहुन्छ।</b> त्यो खातामा जान <a data-l10n-name='reload'>पृष्ठ रिलोड गर्नुहोस्</a>। तपाईंले फेरि लग इन गर्दा सुरक्षित नगरिएका परिवर्तनहरू पुनर्स्थापित हुनेछन्।
+dbsc-unbound-banner = यो ब्राउजरले उपकरणसँग बाँधिएका सत्रहरू समर्थन गर्दैन, त्यसैले तपाईंले हरेक १० मिनेटमा फेरि लग इन गर्नुपर्नेछ। <a data-l10n-name='settings'>सुरक्षा सेटिङहरू</a>
+dbsc-expiring-banner = तपाईं २ मिनेटभन्दा कम समयमा लग आउट हुनुहुनेछ। काम जारी राख्न <a data-l10n-name='signin'>फेरि लग इन गर्नुहोस्</a>।
 
 banner-undo-warning = पूर्ववत गर्न अरू केही छैन!
 banner-redo-warning = फेरि गर्न अरू केही छैन!

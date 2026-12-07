@@ -435,6 +435,31 @@ me-security-rename = перейменувати
 me-security-save = зберегти
 me-security-delete-pk = Видалити ключ доступу?
 me-security-yesdel = так, видалити
+me-security-dbsc-title = Сеанси, прив'язані до пристрою
+me-security-browser-protected = <b>Цей браузер захищено.</b> Його сеанс прив'язано до цього пристрою.
+me-security-browser-unprotected = <b>Цей браузер не захищено.</b> Можливо, він не підтримує сеанси, прив'язані до пристрою. Браузери з такою підтримкою захищаються автоматично.
+me-security-browser-expires = Вам потрібно буде знову ввійти о {$time}.
+me-security-this-browser = Цей браузер
+me-security-session-details = Вхід: {$created}, останнє використання: {$last_used}
+me-security-browser-on = {$browser} на {$os}
+me-security-unknown-browser = Невідомий браузер
+me-security-devices-listed = Тут показано лише захищені браузери.
+me-security-devices-none = Тут показано лише захищені браузери, а ви не ввійшли в жодному з них.
+me-security-sessions-failed = Не вдалося завантажити ваші пристрої. Оновіть сторінку, щоб спробувати ще раз.
+me-security-require-label = Вимагати сеанси, прив'язані до пристрою:
+me-security-require = Це означає, що якщо ви ввійдете в браузері, який неможливо захистити, ваш сеанс буде обмежено кількома хвилинами, після чого доведеться ввійти знову. Також це вимикає доступ до вашого облікового запису для сторонніх застосунків і MCP. Рекомендовано, лише якщо ви завжди користуєтеся Coggle на підтримуваних пристроях.
+me-security-require-confirm = Коли ви ввімкнете цей параметр:
+me-security-require-confirm-others = Ви вийдете із системи в усіх інших браузерах і на всіх пристроях.
+me-security-require-confirm-apps = Coggle працюватиме лише в браузері: MCP та будь-які інші застосунки, підключені до вашого облікового запису, перестануть працювати, і їх не можна буде підключити знову, доки цей параметр увімкнено.
+me-security-require-confirm-unsupported = У браузерах без підтримки сеансів, прив'язаних до пристрою (зараз це Safari, Firefox і Chrome на деяких платформах), вам доведеться входити кожні 10 хвилин.
+me-security-require-confirm-this = <b>Цей браузер не захищено</b>, тому в ньому буде виконано вихід через 10 хвилин після вашого останнього входу.
+me-security-require-turn-on = Увімкнути
+me-security-require-cancel = Скасувати
+me-security-require-reauth = Для цього потрібен нещодавній вхід у систему. Будь ласка, <a data-l10n-name='signin'>увійдіть знову</a>.
+me-security-require-off-note = Якщо цей параметр буде вимкнено, ми повідомимо вас про це електронною поштою.
+me-security-logout-others = Вийти лише з інших сеансів
+me-security-logged-out-others = Ви вийшли з усіх інших сеансів.
+me-security-request-failed = Не вдалося виконати запит, спробуйте ще раз.
 
 # /me/appearance
 me-appearance-title = Вигляд інтерфейсу
@@ -625,6 +650,14 @@ readonly-warning = Ви не можете редагувати цю діагра
 websocket-offline = Зміни в реальному часі недоступні через проблеми з мережею. <a data-l10n-name='helpfix'>Докладніше</a>
 
 disconnect-warning = <b>З'єднання втрачено</b>: зміни можуть не зберегтися
+
+session-signed-out-signin = <b>Ви вийшли із системи.</b> <a data-l10n-name='signin'>Увійдіть знову</a> або <a data-l10n-name='reload'>оновіть сторінку</a>, щоб продовжити.
+session-signed-out-signin-unsaved = <b>Ви вийшли із системи.</b> <a data-l10n-name='signin'>Увійдіть знову</a> або <a data-l10n-name='reload'>оновіть сторінку</a>, щоб продовжити. Незбережені зміни буде відновлено, коли ви знову ввійдете в систему.
+session-signed-in = <b>Ви ввійшли в систему після того, як відкрили цю сторінку.</b> <a data-l10n-name='reload'>Оновіть сторінку</a>, щоб продовжити.
+session-other-account = <b>Тепер ви ввійшли в інший обліковий запис.</b> <a data-l10n-name='reload'>Оновіть сторінку</a>, щоб перейти до нього.
+session-other-account-unsaved = <b>Тепер ви ввійшли в інший обліковий запис.</b> <a data-l10n-name='reload'>Оновіть сторінку</a>, щоб перейти до нього. Незбережені зміни буде відновлено, коли ви знову ввійдете в систему.
+dbsc-unbound-banner = Цей браузер не підтримує сеанси, прив'язані до пристрою, тому вам доведеться знову входити кожні 10 хвилин. <a data-l10n-name='settings'>Налаштування безпеки</a>
+dbsc-expiring-banner = Менш ніж за 2 хвилини буде виконано вихід із системи. <a data-l10n-name='signin'>Увійдіть знову</a>, щоб продовжити роботу.
 
 banner-undo-warning = Більше нічого скасовувати!
 banner-redo-warning = Більше нічого повторювати!

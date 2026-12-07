@@ -430,6 +430,31 @@ me-security-rename = byt namn
 me-security-save = spara
 me-security-delete-pk = Ta bort nyckeln?
 me-security-yesdel = ja, ta bort
+me-security-dbsc-title = Enhetsbundna sessioner
+me-security-browser-protected = <b>Den här webbläsaren är skyddad.</b> Dess session är knuten till den här enheten.
+me-security-browser-unprotected = <b>Den här webbläsaren är inte skyddad.</b> Den kanske inte stöder enhetsbundna sessioner. Webbläsare som gör det skyddas automatiskt.
+me-security-browser-expires = Du behöver logga in igen kl. {$time}.
+me-security-this-browser = Den här webbläsaren
+me-security-session-details = Inloggad {$created}, senast använd: {$last_used}
+me-security-browser-on = {$browser} på {$os}
+me-security-unknown-browser = Okänd webbläsare
+me-security-devices-listed = Endast skyddade webbläsare visas här.
+me-security-devices-none = Endast skyddade webbläsare visas här, och du är inte inloggad i någon av dem.
+me-security-sessions-failed = Dina enheter kunde inte läsas in. Ladda om sidan för att försöka igen.
+me-security-require-label = Kräv enhetsbundna sessioner:
+me-security-require = Det innebär att om du loggar in med en webbläsare som inte kan skyddas begränsas din session till några minuter, och sedan måste du logga in igen. Det stänger också av åtkomsten till ditt konto för appar från tredje part och MCP. Rekommenderas bara om du alltid använder Coggle på enheter som stöds.
+me-security-require-confirm = När du aktiverar detta:
+me-security-require-confirm-others = Du loggas ut i alla andra webbläsare och på alla andra enheter.
+me-security-require-confirm-apps = Coggle fungerar bara i webbläsaren: MCP och alla andra appar som är anslutna till ditt konto slutar fungera, och kan inte anslutas igen så länge detta är aktiverat.
+me-security-require-confirm-unsupported = I webbläsare utan enhetsbundna sessioner (för närvarande Safari, Firefox och Chrome på vissa plattformar) måste du logga in var tionde minut.
+me-security-require-confirm-this = <b>Den här webbläsaren är inte skyddad</b>, så den loggas ut 10 minuter efter att du senast loggade in.
+me-security-require-turn-on = Aktivera
+me-security-require-cancel = Avbryt
+me-security-require-reauth = Det här kräver att du har loggat in nyligen. <a data-l10n-name='signin'>Logga in igen</a>.
+me-security-require-off-note = Om detta stängs av skickar vi ett e-postmeddelande för att meddela dig.
+me-security-logout-others = Logga bara ut andra sessioner
+me-security-logged-out-others = Du har loggats ut från alla dina andra sessioner.
+me-security-request-failed = Begäran misslyckades, försök igen.
 
 # /me/appearance
 me-appearance-title = Gränssnittets utseende
@@ -620,6 +645,14 @@ readonly-warning = Du kan inte redigera det här diagrammet. <div data-l10n-name
 websocket-offline = Ändringar i realtid är inte tillgängliga på grund av nätverket. <a data-l10n-name='helpfix'>Mer information</a>
 
 disconnect-warning = <b>Anslutningen bröts</b>: ändringar kanske inte sparas
+
+session-signed-out-signin = <b>Du är inte längre inloggad.</b> <a data-l10n-name='signin'>Logga in igen</a> eller <a data-l10n-name='reload'>ladda om sidan</a> för att fortsätta.
+session-signed-out-signin-unsaved = <b>Du är inte längre inloggad.</b> <a data-l10n-name='signin'>Logga in igen</a> eller <a data-l10n-name='reload'>ladda om sidan</a> för att fortsätta. Osparade ändringar återställs när du loggar in igen.
+session-signed-in = <b>Du har loggat in sedan du öppnade den här sidan.</b> <a data-l10n-name='reload'>Ladda om sidan</a> för att fortsätta.
+session-other-account = <b>Du är nu inloggad på ett annat konto.</b> <a data-l10n-name='reload'>Ladda om sidan</a> för att byta till det.
+session-other-account-unsaved = <b>Du är nu inloggad på ett annat konto.</b> <a data-l10n-name='reload'>Ladda om sidan</a> för att byta till det. Osparade ändringar återställs när du loggar in igen.
+dbsc-unbound-banner = Den här webbläsaren stöder inte enhetsbundna sessioner, så du behöver logga in igen var tionde minut. <a data-l10n-name='settings'>Säkerhetsinställningar</a>
+dbsc-expiring-banner = Du loggas ut om mindre än 2 minuter. <a data-l10n-name='signin'>Logga in igen</a> för att fortsätta arbeta.
 
 banner-undo-warning = Inget mer att ångra!
 banner-redo-warning = Inget mer att göra om!

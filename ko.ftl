@@ -427,6 +427,31 @@ me-security-rename = 이름 바꾸기
 me-security-save = 저장
 me-security-delete-pk = 패스키를 삭제할까요?
 me-security-yesdel = 예, 삭제합니다
+me-security-dbsc-title = 기기 바인딩 세션
+me-security-browser-protected = <b>이 브라우저는 보호되고 있습니다.</b> 세션이 이 기기에 연결되어 있습니다.
+me-security-browser-unprotected = <b>이 브라우저는 보호되지 않습니다.</b> 기기 바인딩 세션을 지원하지 않을 수 있습니다. 지원하는 브라우저는 자동으로 보호됩니다.
+me-security-browser-expires = {$time}에 다시 로그인해야 합니다.
+me-security-this-browser = 이 브라우저
+me-security-session-details = 로그인: {$created}, 마지막 사용: {$last_used}
+me-security-browser-on = {$browser} ({$os})
+me-security-unknown-browser = 알 수 없는 브라우저
+me-security-devices-listed = 여기에는 보호된 브라우저만 표시됩니다.
+me-security-devices-none = 여기에는 보호된 브라우저만 표시되며, 현재 로그인된 보호된 브라우저가 없습니다.
+me-security-sessions-failed = 기기를 불러오지 못했습니다. 페이지를 새로고침하여 다시 시도하세요.
+me-security-require-label = 기기 바인딩 세션 필수:
+me-security-require = 이 설정을 켜면 보호할 수 없는 브라우저로 로그인할 경우 세션이 몇 분으로 제한되며, 그 후에는 다시 로그인해야 합니다. 또한 타사 앱과 MCP의 계정 접근도 차단됩니다. 항상 지원되는 기기에서 Coggle을 사용하는 경우에만 권장합니다.
+me-security-require-confirm = 이 설정을 켜면:
+me-security-require-confirm-others = 다른 모든 브라우저와 기기에서 로그아웃됩니다.
+me-security-require-confirm-apps = Coggle은 브라우저에서만 작동합니다. MCP 및 계정에 연결된 다른 모든 앱이 작동을 멈추며, 이 설정이 켜져 있는 동안에는 다시 연결할 수 없습니다.
+me-security-require-confirm-unsupported = 기기 바인딩 세션을 지원하지 않는 브라우저(현재 Safari, Firefox, 일부 플랫폼의 Chrome)에서는 10분마다 로그인해야 합니다.
+me-security-require-confirm-this = <b>이 브라우저는 보호되지 않으므로</b> 마지막으로 로그인한 지 10분 후에 로그아웃됩니다.
+me-security-require-turn-on = 켜기
+me-security-require-cancel = 취소
+me-security-require-reauth = 이 작업을 하려면 최근에 로그인한 상태여야 합니다. <a data-l10n-name='signin'>다시 로그인</a>해 주세요.
+me-security-require-off-note = 이 설정이 꺼지면 이메일로 알려 드립니다.
+me-security-logout-others = 다른 세션만 로그아웃
+me-security-logged-out-others = 다른 모든 세션에서 로그아웃되었습니다.
+me-security-request-failed = 요청에 실패했습니다. 다시 시도하세요.
 
 # /me/appearance
 me-appearance-title = 인터페이스 화면 모드
@@ -617,6 +642,14 @@ readonly-warning = 이 다이어그램을 편집할 수 없습니다. <div data-
 websocket-offline = 네트워크 문제로 실시간 변경을 사용할 수 없습니다. <a data-l10n-name='helpfix'>자세히 알아보기</a>
 
 disconnect-warning = <b>연결이 끊어졌습니다</b>: 변경 사항이 저장되지 않을 수 있습니다
+
+session-signed-out-signin = <b>로그아웃되었습니다.</b> 계속하려면 <a data-l10n-name='signin'>다시 로그인</a>하거나 <a data-l10n-name='reload'>페이지를 새로고침</a>하세요.
+session-signed-out-signin-unsaved = <b>로그아웃되었습니다.</b> 계속하려면 <a data-l10n-name='signin'>다시 로그인</a>하거나 <a data-l10n-name='reload'>페이지를 새로고침</a>하세요. 저장되지 않은 변경 사항은 다시 로그인하면 복원됩니다.
+session-signed-in = <b>이 페이지를 연 후에 로그인했습니다.</b> 계속하려면 <a data-l10n-name='reload'>페이지를 새로고침</a>하세요.
+session-other-account = <b>지금 다른 계정으로 로그인되어 있습니다.</b> 그 계정으로 전환하려면 <a data-l10n-name='reload'>페이지를 새로고침</a>하세요.
+session-other-account-unsaved = <b>지금 다른 계정으로 로그인되어 있습니다.</b> 그 계정으로 전환하려면 <a data-l10n-name='reload'>페이지를 새로고침</a>하세요. 저장되지 않은 변경 사항은 다시 로그인하면 복원됩니다.
+dbsc-unbound-banner = 이 브라우저는 기기 바인딩 세션을 지원하지 않으므로 10분마다 다시 로그인해야 합니다. <a data-l10n-name='settings'>보안 설정</a>
+dbsc-expiring-banner = 2분 이내에 로그아웃됩니다. 계속 작업하려면 <a data-l10n-name='signin'>다시 로그인</a>하세요.
 
 banner-undo-warning = 더 이상 실행 취소할 수 없습니다!
 banner-redo-warning = 더 이상 다시 실행할 수 없습니다!

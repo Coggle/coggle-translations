@@ -427,6 +427,31 @@ me-security-rename = 重命名
 me-security-save = 保存
 me-security-delete-pk = 删除通行密钥？
 me-security-yesdel = 是，删除
+me-security-dbsc-title = 设备绑定会话
+me-security-browser-protected = <b>此浏览器已受保护。</b>它的会话已绑定到这台设备。
+me-security-browser-unprotected = <b>此浏览器未受保护。</b>它可能不支持设备绑定会话。支持的浏览器会自动受到保护。
+me-security-browser-expires = 你需要在 {$time} 重新登录。
+me-security-this-browser = 此浏览器
+me-security-session-details = 登录于 {$created}，上次使用：{$last_used}
+me-security-browser-on = {$browser}（{$os}）
+me-security-unknown-browser = 未知浏览器
+me-security-devices-listed = 这里只列出受保护的浏览器。
+me-security-devices-none = 这里只列出受保护的浏览器，你目前没有在任何受保护的浏览器上登录。
+me-security-sessions-failed = 无法加载你的设备。请刷新页面重试。
+me-security-require-label = 要求使用设备绑定会话：
+me-security-require = 开启后，如果你使用无法受保护的浏览器登录，会话将只能持续几分钟，之后需要重新登录。这还会禁止第三方应用和 MCP 访问你的账户。仅建议在你始终使用受支持的设备访问 Coggle 时开启。
+me-security-require-confirm = 开启此选项后：
+me-security-require-confirm-others = 你将在所有其他浏览器和设备上退出登录。
+me-security-require-confirm-apps = Coggle 将只能在浏览器中使用：MCP 以及连接到你账户的其他应用都将停止工作，并且在此选项开启期间无法重新连接。
+me-security-require-confirm-unsupported = 在不支持设备绑定会话的浏览器（目前包括 Safari、Firefox，以及部分平台上的 Chrome）中，你需要每 10 分钟登录一次。
+me-security-require-confirm-this = <b>此浏览器未受保护</b>，因此会在你上次登录 10 分钟后退出登录。
+me-security-require-turn-on = 开启
+me-security-require-cancel = 取消
+me-security-require-reauth = 此操作需要你最近登录过。请<a data-l10n-name='signin'>重新登录</a>。
+me-security-require-off-note = 如果关闭此选项，我们会发送电子邮件通知你。
+me-security-logout-others = 仅退出其他会话
+me-security-logged-out-others = 你已退出所有其他会话。
+me-security-request-failed = 请求失败，请重试。
 
 # /me/appearance
 me-appearance-title = 界面外观
@@ -617,6 +642,14 @@ readonly-warning = 你无法编辑这个图表。<div data-l10n-name="suggestion
 websocket-offline = 由于网络问题，暂时无法实时同步修改。<a data-l10n-name='helpfix'>了解更多</a>
 
 disconnect-warning = <b>连接已断开</b>：修改可能不会保存
+
+session-signed-out-signin = <b>你已退出登录。</b>请<a data-l10n-name='signin'>重新登录</a>或<a data-l10n-name='reload'>刷新页面</a>后继续。
+session-signed-out-signin-unsaved = <b>你已退出登录。</b>请<a data-l10n-name='signin'>重新登录</a>或<a data-l10n-name='reload'>刷新页面</a>后继续。重新登录后，未保存的修改将会恢复。
+session-signed-in = <b>你在打开此页面后登录了账户。</b>请<a data-l10n-name='reload'>刷新页面</a>后继续。
+session-other-account = <b>你现在登录的是另一个账户。</b>请<a data-l10n-name='reload'>刷新页面</a>以切换到该账户。
+session-other-account-unsaved = <b>你现在登录的是另一个账户。</b>请<a data-l10n-name='reload'>刷新页面</a>以切换到该账户。重新登录后，未保存的修改将会恢复。
+dbsc-unbound-banner = 此浏览器不支持设备绑定会话，因此你需要每 10 分钟重新登录一次。<a data-l10n-name='settings'>安全设置</a>
+dbsc-expiring-banner = 你将在 2 分钟内退出登录。请<a data-l10n-name='signin'>重新登录</a>以继续工作。
 
 banner-undo-warning = 没有可撤销的操作了！
 banner-redo-warning = 没有可重做的操作了！

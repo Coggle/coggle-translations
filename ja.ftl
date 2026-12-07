@@ -427,6 +427,31 @@ me-security-rename = 名前を変更
 me-security-save = 保存
 me-security-delete-pk = パスキーを削除しますか？
 me-security-yesdel = はい、削除します
+me-security-dbsc-title = デバイスバインドセッション
+me-security-browser-protected = <b>このブラウザは保護されています。</b>セッションはこのデバイスに結び付けられています。
+me-security-browser-unprotected = <b>このブラウザは保護されていません。</b>デバイスバインドセッションに対応していない可能性があります。対応しているブラウザは自動的に保護されます。
+me-security-browser-expires = {$time}に再度ログインする必要があります。
+me-security-this-browser = このブラウザ
+me-security-session-details = ログイン: {$created}、最終使用: {$last_used}
+me-security-browser-on = {$browser}（{$os}）
+me-security-unknown-browser = 不明なブラウザ
+me-security-devices-listed = ここには保護されたブラウザのみが表示されます。
+me-security-devices-none = ここには保護されたブラウザのみが表示されます。現在、ログインしている保護されたブラウザはありません。
+me-security-sessions-failed = デバイスを読み込めませんでした。ページを再読み込みして、もう一度お試しください。
+me-security-require-label = デバイスバインドセッションを必須にする:
+me-security-require = これを有効にすると、保護できないブラウザでログインした場合、セッションは数分間に制限され、その後再度ログインする必要があります。また、サードパーティのアプリやMCPからアカウントへのアクセスも無効になります。常に対応デバイスでCoggleを使用する場合にのみおすすめします。
+me-security-require-confirm = これを有効にすると:
+me-security-require-confirm-others = 他のすべてのブラウザとデバイスからログアウトされます。
+me-security-require-confirm-apps = Coggleはブラウザでのみ動作するようになります。MCPやアカウントに接続されているその他のアプリは動作しなくなり、この設定が有効な間は再接続できません。
+me-security-require-confirm-unsupported = デバイスバインドセッションに対応していないブラウザ（現在はSafari、Firefox、および一部のプラットフォームのChrome）では、10分ごとにログインする必要があります。
+me-security-require-confirm-this = <b>このブラウザは保護されていない</b>ため、最後にログインしてから10分後にログアウトされます。
+me-security-require-turn-on = 有効にする
+me-security-require-cancel = キャンセル
+me-security-require-reauth = この操作を行うには、最近ログインしている必要があります。<a data-l10n-name='signin'>再度ログイン</a>してください。
+me-security-require-off-note = これを無効にすると、メールでお知らせします。
+me-security-logout-others = 他のセッションのみログアウト
+me-security-logged-out-others = 他のすべてのセッションからログアウトしました。
+me-security-request-failed = リクエストに失敗しました。もう一度お試しください。
 
 # /me/appearance
 me-appearance-title = 画面の外観
@@ -617,6 +642,14 @@ readonly-warning = このダイアグラムは編集できません。<div data-
 websocket-offline = ネットワークの問題により、リアルタイムの変更を利用できません。<a data-l10n-name='helpfix'>詳しくはこちら</a>
 
 disconnect-warning = <b>接続が切れました</b>: 変更が保存されない可能性があります
+
+session-signed-out-signin = <b>ログアウトされました。</b>続けるには<a data-l10n-name='signin'>再度ログイン</a>するか、<a data-l10n-name='reload'>ページを再読み込み</a>してください。
+session-signed-out-signin-unsaved = <b>ログアウトされました。</b>続けるには<a data-l10n-name='signin'>再度ログイン</a>するか、<a data-l10n-name='reload'>ページを再読み込み</a>してください。保存されていない変更は、再度ログインすると復元されます。
+session-signed-in = <b>このページを開いた後にログインしました。</b>続けるには<a data-l10n-name='reload'>ページを再読み込み</a>してください。
+session-other-account = <b>現在、別のアカウントでログインしています。</b>そのアカウントに切り替えるには<a data-l10n-name='reload'>ページを再読み込み</a>してください。
+session-other-account-unsaved = <b>現在、別のアカウントでログインしています。</b>そのアカウントに切り替えるには<a data-l10n-name='reload'>ページを再読み込み</a>してください。保存されていない変更は、再度ログインすると復元されます。
+dbsc-unbound-banner = このブラウザはデバイスバインドセッションに対応していないため、10分ごとに再度ログインする必要があります。<a data-l10n-name='settings'>セキュリティ設定</a>
+dbsc-expiring-banner = 2分以内にログアウトされます。作業を続けるには<a data-l10n-name='signin'>再度ログイン</a>してください。
 
 banner-undo-warning = これ以上元に戻せません！
 banner-redo-warning = これ以上やり直せません！

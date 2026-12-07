@@ -429,6 +429,31 @@ me-security-rename = renomear
 me-security-save = salvar
 me-security-delete-pk = Excluir chave de acesso?
 me-security-yesdel = sim, excluir
+me-security-dbsc-title = Sessões vinculadas ao dispositivo
+me-security-browser-protected = <b>Este navegador está protegido.</b> A sessão dele está vinculada a este dispositivo.
+me-security-browser-unprotected = <b>Este navegador não está protegido.</b> Talvez ele não seja compatível com sessões vinculadas ao dispositivo. Os navegadores compatíveis são protegidos automaticamente.
+me-security-browser-expires = Você precisará entrar novamente às {$time}.
+me-security-this-browser = Este navegador
+me-security-session-details = Entrou em {$created}, último uso: {$last_used}
+me-security-browser-on = {$browser} em {$os}
+me-security-unknown-browser = Navegador desconhecido
+me-security-devices-listed = Apenas navegadores protegidos são listados aqui.
+me-security-devices-none = Apenas navegadores protegidos são listados aqui, e você não está conectado em nenhum deles.
+me-security-sessions-failed = Não foi possível carregar seus dispositivos. Recarregue a página para tentar novamente.
+me-security-require-label = Exigir sessões vinculadas ao dispositivo:
+me-security-require = Isso significa que, se você entrar usando um navegador que não pode ser protegido, sua sessão ficará limitada a alguns minutos e depois você precisará entrar novamente. Também desativa o acesso à sua conta por aplicativos de terceiros e MCP. Recomendado apenas se você sempre usa o Coggle em dispositivos compatíveis.
+me-security-require-confirm = Ao ativar esta opção:
+me-security-require-confirm-others = Você será desconectado de todos os outros navegadores e dispositivos.
+me-security-require-confirm-apps = O Coggle só funcionará no navegador: o MCP e quaisquer outros aplicativos conectados à sua conta deixarão de funcionar, e não poderão ser conectados novamente enquanto esta opção estiver ativada.
+me-security-require-confirm-unsupported = Navegadores sem sessões vinculadas ao dispositivo (atualmente Safari, Firefox e Chrome em algumas plataformas) exigirão que você entre a cada 10 minutos.
+me-security-require-confirm-this = <b>Este navegador não está protegido</b>, então ele será desconectado 10 minutos depois da última vez que você entrou.
+me-security-require-turn-on = Ativar
+me-security-require-cancel = Cancelar
+me-security-require-reauth = Para fazer isso, você precisa ter entrado recentemente. <a data-l10n-name='signin'>Entre novamente</a>.
+me-security-require-off-note = Se esta opção for desativada, enviaremos um e-mail para avisar você.
+me-security-logout-others = Sair apenas das outras sessões
+me-security-logged-out-others = Você saiu de todas as suas outras sessões.
+me-security-request-failed = A solicitação falhou, tente novamente.
 
 # /me/appearance
 me-appearance-title = Aparência da interface
@@ -619,6 +644,14 @@ readonly-warning = Você não pode editar este diagrama. <div data-l10n-name="su
 websocket-offline = As alterações em tempo real estão indisponíveis devido a problemas de rede. <a data-l10n-name='helpfix'>Mais informações</a>
 
 disconnect-warning = <b>Conexão perdida</b>: As alterações podem não ser salvas
+
+session-signed-out-signin = <b>Você não está mais conectado.</b> <a data-l10n-name='signin'>Entre novamente</a> ou <a data-l10n-name='reload'>recarregue a página</a> para continuar.
+session-signed-out-signin-unsaved = <b>Você não está mais conectado.</b> <a data-l10n-name='signin'>Entre novamente</a> ou <a data-l10n-name='reload'>recarregue a página</a> para continuar. As alterações não salvas serão restauradas quando você entrar novamente.
+session-signed-in = <b>Você entrou na sua conta depois de abrir esta página.</b> <a data-l10n-name='reload'>Recarregue a página</a> para continuar.
+session-other-account = <b>Agora você está conectado a outra conta.</b> <a data-l10n-name='reload'>Recarregue a página</a> para mudar para ela.
+session-other-account-unsaved = <b>Agora você está conectado a outra conta.</b> <a data-l10n-name='reload'>Recarregue a página</a> para mudar para ela. As alterações não salvas serão restauradas quando você entrar novamente.
+dbsc-unbound-banner = Este navegador não é compatível com sessões vinculadas ao dispositivo, então você precisará entrar novamente a cada 10 minutos. <a data-l10n-name='settings'>Configurações de segurança</a>
+dbsc-expiring-banner = Você será desconectado em menos de 2 minutos. <a data-l10n-name='signin'>Entre novamente</a> para continuar trabalhando.
 
 banner-undo-warning = Nada mais para desfazer!
 banner-redo-warning = Nada mais para refazer!

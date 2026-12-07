@@ -426,6 +426,31 @@ me-security-rename = đổi tên
 me-security-save = lưu
 me-security-delete-pk = Xóa khóa truy cập?
 me-security-yesdel = có, xóa
+me-security-dbsc-title = Phiên gắn với thiết bị
+me-security-browser-protected = <b>Trình duyệt này đã được bảo vệ.</b> Phiên của nó được gắn với thiết bị này.
+me-security-browser-unprotected = <b>Trình duyệt này chưa được bảo vệ.</b> Có thể nó không hỗ trợ phiên gắn với thiết bị. Các trình duyệt có hỗ trợ sẽ được bảo vệ tự động.
+me-security-browser-expires = Bạn sẽ cần đăng nhập lại lúc {$time}.
+me-security-this-browser = Trình duyệt này
+me-security-session-details = Đăng nhập: {$created}, lần dùng gần nhất: {$last_used}
+me-security-browser-on = {$browser} trên {$os}
+me-security-unknown-browser = Trình duyệt không xác định
+me-security-devices-listed = Chỉ các trình duyệt được bảo vệ mới được liệt kê ở đây.
+me-security-devices-none = Chỉ các trình duyệt được bảo vệ mới được liệt kê ở đây, và bạn chưa đăng nhập trên trình duyệt nào như vậy.
+me-security-sessions-failed = Không thể tải các thiết bị của bạn. Vui lòng tải lại trang để thử lại.
+me-security-require-label = Yêu cầu phiên gắn với thiết bị:
+me-security-require = Điều này có nghĩa là nếu bạn đăng nhập bằng một trình duyệt không thể được bảo vệ, phiên của bạn sẽ chỉ kéo dài vài phút, sau đó bạn sẽ phải đăng nhập lại. Tùy chọn này cũng tắt quyền truy cập vào tài khoản của bạn từ các ứng dụng bên thứ ba và MCP. Chỉ nên bật nếu bạn luôn dùng Coggle trên các thiết bị được hỗ trợ.
+me-security-require-confirm = Khi bạn bật tùy chọn này:
+me-security-require-confirm-others = Bạn sẽ bị đăng xuất khỏi mọi trình duyệt và thiết bị khác.
+me-security-require-confirm-apps = Coggle sẽ chỉ hoạt động trong trình duyệt: MCP và mọi ứng dụng khác được kết nối với tài khoản của bạn sẽ ngừng hoạt động, và không thể kết nối lại trong khi tùy chọn này đang bật.
+me-security-require-confirm-unsupported = Với các trình duyệt không hỗ trợ phiên gắn với thiết bị (hiện tại là Safari, Firefox và Chrome trên một số nền tảng), bạn sẽ phải đăng nhập lại sau mỗi 10 phút.
+me-security-require-confirm-this = <b>Trình duyệt này chưa được bảo vệ</b>, nên nó sẽ bị đăng xuất 10 phút sau lần đăng nhập gần nhất của bạn.
+me-security-require-turn-on = Bật
+me-security-require-cancel = Hủy
+me-security-require-reauth = Thao tác này yêu cầu bạn đã đăng nhập gần đây. Vui lòng <a data-l10n-name='signin'>đăng nhập lại</a>.
+me-security-require-off-note = Nếu tùy chọn này bị tắt, chúng tôi sẽ gửi email để thông báo cho bạn.
+me-security-logout-others = Chỉ đăng xuất các phiên khác
+me-security-logged-out-others = Bạn đã đăng xuất khỏi tất cả các phiên khác.
+me-security-request-failed = Yêu cầu không thành công, vui lòng thử lại.
 
 # /me/appearance
 me-appearance-title = Giao diện
@@ -616,6 +641,14 @@ readonly-warning = Bạn không thể chỉnh sửa sơ đồ này. <div data-l1
 websocket-offline = Không thể cập nhật thay đổi theo thời gian thực do sự cố mạng. <a data-l10n-name='helpfix'>Thêm thông tin</a>
 
 disconnect-warning = <b>Mất kết nối</b>: Các thay đổi có thể không được lưu
+
+session-signed-out-signin = <b>Bạn không còn đăng nhập nữa.</b> <a data-l10n-name='signin'>Đăng nhập lại</a> hoặc <a data-l10n-name='reload'>tải lại trang</a> để tiếp tục.
+session-signed-out-signin-unsaved = <b>Bạn không còn đăng nhập nữa.</b> <a data-l10n-name='signin'>Đăng nhập lại</a> hoặc <a data-l10n-name='reload'>tải lại trang</a> để tiếp tục. Các thay đổi chưa lưu sẽ được khôi phục khi bạn đăng nhập lại.
+session-signed-in = <b>Bạn đã đăng nhập sau khi mở trang này.</b> <a data-l10n-name='reload'>Tải lại trang</a> để tiếp tục.
+session-other-account = <b>Bạn hiện đang đăng nhập vào một tài khoản khác.</b> <a data-l10n-name='reload'>Tải lại trang</a> để chuyển sang tài khoản đó.
+session-other-account-unsaved = <b>Bạn hiện đang đăng nhập vào một tài khoản khác.</b> <a data-l10n-name='reload'>Tải lại trang</a> để chuyển sang tài khoản đó. Các thay đổi chưa lưu sẽ được khôi phục khi bạn đăng nhập lại.
+dbsc-unbound-banner = Trình duyệt này không hỗ trợ phiên gắn với thiết bị, nên bạn sẽ cần đăng nhập lại sau mỗi 10 phút. <a data-l10n-name='settings'>Cài đặt bảo mật</a>
+dbsc-expiring-banner = Bạn sẽ bị đăng xuất trong vòng chưa đầy 2 phút. <a data-l10n-name='signin'>Đăng nhập lại</a> để tiếp tục làm việc.
 
 banner-undo-warning = Không còn gì để hoàn tác!
 banner-redo-warning = Không còn gì để làm lại!

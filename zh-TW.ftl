@@ -427,6 +427,31 @@ me-security-rename = 重新命名
 me-security-save = 儲存
 me-security-delete-pk = 要刪除通行金鑰嗎？
 me-security-yesdel = 是，刪除
+me-security-dbsc-title = 裝置綁定工作階段
+me-security-browser-protected = <b>這個瀏覽器已受到保護。</b>它的工作階段已綁定到這部裝置。
+me-security-browser-unprotected = <b>這個瀏覽器未受到保護。</b>它可能不支援裝置綁定工作階段。支援的瀏覽器會自動受到保護。
+me-security-browser-expires = 你需要在 {$time} 重新登入。
+me-security-this-browser = 這個瀏覽器
+me-security-session-details = 登入時間：{$created}，上次使用：{$last_used}
+me-security-browser-on = {$browser}（{$os}）
+me-security-unknown-browser = 未知的瀏覽器
+me-security-devices-listed = 這裡只會列出受保護的瀏覽器。
+me-security-devices-none = 這裡只會列出受保護的瀏覽器，你目前沒有在任何受保護的瀏覽器上登入。
+me-security-sessions-failed = 無法載入你的裝置。請重新載入頁面再試一次。
+me-security-require-label = 要求使用裝置綁定工作階段：
+me-security-require = 開啟後，如果你使用無法受到保護的瀏覽器登入，工作階段將只能維持幾分鐘，之後就必須重新登入。這也會停止第三方應用程式和 MCP 存取你的帳號。建議只在你一律使用支援的裝置使用 Coggle 時開啟。
+me-security-require-confirm = 開啟這個選項後：
+me-security-require-confirm-others = 你將在所有其他瀏覽器和裝置上登出。
+me-security-require-confirm-apps = Coggle 將只能在瀏覽器中使用：MCP 以及連結到你帳號的其他應用程式都會停止運作，而且在這個選項開啟期間無法重新連結。
+me-security-require-confirm-unsupported = 在不支援裝置綁定工作階段的瀏覽器（目前包括 Safari、Firefox，以及部分平台上的 Chrome）中，你需要每 10 分鐘登入一次。
+me-security-require-confirm-this = <b>這個瀏覽器未受到保護</b>，因此會在你上次登入 10 分鐘後登出。
+me-security-require-turn-on = 開啟
+me-security-require-cancel = 取消
+me-security-require-reauth = 此操作需要你最近登入過。請<a data-l10n-name='signin'>重新登入</a>。
+me-security-require-off-note = 如果關閉這個選項，我們會寄送電子郵件通知你。
+me-security-logout-others = 只登出其他工作階段
+me-security-logged-out-others = 你已登出所有其他工作階段。
+me-security-request-failed = 要求失敗，請再試一次。
 
 # /me/appearance
 me-appearance-title = 介面外觀
@@ -617,6 +642,14 @@ readonly-warning = 你無法編輯這張圖表。<div data-l10n-name="suggestion
 websocket-offline = 由於網路問題，目前無法使用即時變更。<a data-l10n-name='helpfix'>了解更多</a>
 
 disconnect-warning = <b>連線中斷</b>：變更可能不會儲存
+
+session-signed-out-signin = <b>你已登出。</b>請<a data-l10n-name='signin'>重新登入</a>或<a data-l10n-name='reload'>重新載入頁面</a>後繼續。
+session-signed-out-signin-unsaved = <b>你已登出。</b>請<a data-l10n-name='signin'>重新登入</a>或<a data-l10n-name='reload'>重新載入頁面</a>後繼續。重新登入後，尚未儲存的變更將會還原。
+session-signed-in = <b>你在開啟此頁面後登入了帳號。</b>請<a data-l10n-name='reload'>重新載入頁面</a>後繼續。
+session-other-account = <b>你現在登入的是另一個帳號。</b>請<a data-l10n-name='reload'>重新載入頁面</a>以切換至該帳號。
+session-other-account-unsaved = <b>你現在登入的是另一個帳號。</b>請<a data-l10n-name='reload'>重新載入頁面</a>以切換至該帳號。重新登入後，尚未儲存的變更將會還原。
+dbsc-unbound-banner = 這個瀏覽器不支援裝置綁定工作階段，因此你需要每 10 分鐘重新登入一次。<a data-l10n-name='settings'>安全性設定</a>
+dbsc-expiring-banner = 你將在 2 分鐘內登出。請<a data-l10n-name='signin'>重新登入</a>以繼續工作。
 
 banner-undo-warning = 沒有可以復原的操作了！
 banner-redo-warning = 沒有可以重做的操作了！

@@ -430,6 +430,31 @@ me-security-rename = umbenennen
 me-security-save = speichern
 me-security-delete-pk = Passkey löschen?
 me-security-yesdel = ja, löschen
+me-security-dbsc-title = Gerätegebundene Sitzungen
+me-security-browser-protected = <b>Dieser Browser ist geschützt.</b> Seine Sitzung ist an dieses Gerät gebunden.
+me-security-browser-unprotected = <b>Dieser Browser ist nicht geschützt.</b> Er unterstützt gerätegebundene Sitzungen möglicherweise nicht. Browser, die sie unterstützen, werden automatisch geschützt.
+me-security-browser-expires = Du musst dich um {$time} erneut anmelden.
+me-security-this-browser = Dieser Browser
+me-security-session-details = Angemeldet am {$created}, zuletzt verwendet: {$last_used}
+me-security-browser-on = {$browser} unter {$os}
+me-security-unknown-browser = Unbekannter Browser
+me-security-devices-listed = Hier werden nur geschützte Browser aufgeführt.
+me-security-devices-none = Hier werden nur geschützte Browser aufgeführt, und du bist in keinem davon angemeldet.
+me-security-sessions-failed = Deine Geräte konnten nicht geladen werden. Bitte lade die Seite neu, um es noch einmal zu versuchen.
+me-security-require-label = Gerätegebundene Sitzungen verlangen:
+me-security-require = Wenn du dich dann in einem Browser anmeldest, der nicht geschützt werden kann, ist deine Sitzung auf wenige Minuten begrenzt, danach musst du dich erneut anmelden. Außerdem haben Apps von Drittanbietern und MCP dann keinen Zugriff mehr auf dein Konto. Nur empfehlenswert, wenn du Coggle immer auf unterstützten Geräten verwendest.
+me-security-require-confirm = Wenn du dies aktivierst:
+me-security-require-confirm-others = Du wirst in allen anderen Browsern und auf allen anderen Geräten abgemeldet.
+me-security-require-confirm-apps = Coggle funktioniert nur noch im Browser: MCP und alle anderen mit deinem Konto verbundenen Apps funktionieren nicht mehr und können nicht erneut verbunden werden, solange dies aktiviert ist.
+me-security-require-confirm-unsupported = In Browsern ohne gerätegebundene Sitzungen (derzeit Safari, Firefox und Chrome auf einigen Plattformen) musst du dich alle 10 Minuten anmelden.
+me-security-require-confirm-this = <b>Dieser Browser ist nicht geschützt</b>, daher wirst du hier 10 Minuten nach deiner letzten Anmeldung abgemeldet.
+me-security-require-turn-on = Aktivieren
+me-security-require-cancel = Abbrechen
+me-security-require-reauth = Dafür musst du dich vor Kurzem angemeldet haben. Bitte <a data-l10n-name='signin'>melde dich erneut an</a>.
+me-security-require-off-note = Wenn dies deaktiviert wird, schicken wir dir zur Info eine E-Mail.
+me-security-logout-others = Nur andere Sitzungen abmelden
+me-security-logged-out-others = Du wurdest von allen deinen anderen Sitzungen abgemeldet.
+me-security-request-failed = Anfrage fehlgeschlagen, bitte versuche es noch einmal.
 
 # /me/appearance
 me-appearance-title = Darstellung der Oberfläche
@@ -620,6 +645,14 @@ readonly-warning = Du kannst dieses Diagramm nicht bearbeiten. <div data-l10n-na
 websocket-offline = Änderungen in Echtzeit sind wegen des Netzwerks nicht verfügbar. <a data-l10n-name='helpfix'>Mehr Informationen</a>
 
 disconnect-warning = <b>Verbindung unterbrochen</b>: Änderungen werden möglicherweise nicht gespeichert
+
+session-signed-out-signin = <b>Du bist nicht mehr angemeldet.</b> <a data-l10n-name='signin'>Melde dich erneut an</a> oder <a data-l10n-name='reload'>lade die Seite neu</a>, um weiterzumachen.
+session-signed-out-signin-unsaved = <b>Du bist nicht mehr angemeldet.</b> <a data-l10n-name='signin'>Melde dich erneut an</a> oder <a data-l10n-name='reload'>lade die Seite neu</a>, um weiterzumachen. Nicht gespeicherte Änderungen werden wiederhergestellt, wenn du dich wieder anmeldest.
+session-signed-in = <b>Du hast dich angemeldet, nachdem du diese Seite geöffnet hast.</b> <a data-l10n-name='reload'>Lade die Seite neu</a>, um weiterzumachen.
+session-other-account = <b>Du bist jetzt mit einem anderen Konto angemeldet.</b> <a data-l10n-name='reload'>Lade die Seite neu</a>, um zu diesem Konto zu wechseln.
+session-other-account-unsaved = <b>Du bist jetzt mit einem anderen Konto angemeldet.</b> <a data-l10n-name='reload'>Lade die Seite neu</a>, um zu diesem Konto zu wechseln. Nicht gespeicherte Änderungen werden wiederhergestellt, wenn du dich wieder anmeldest.
+dbsc-unbound-banner = Dieser Browser unterstützt keine gerätegebundenen Sitzungen, daher musst du dich alle 10 Minuten erneut anmelden. <a data-l10n-name='settings'>Sicherheitseinstellungen</a>
+dbsc-expiring-banner = Du wirst in weniger als 2 Minuten abgemeldet. <a data-l10n-name='signin'>Melde dich erneut an</a>, um weiterzuarbeiten.
 
 banner-undo-warning = Nichts mehr rückgängig zu machen!
 banner-redo-warning = Nichts mehr zu wiederholen!

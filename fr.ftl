@@ -435,6 +435,31 @@ me-security-rename = renommer
 me-security-save = enregistrer
 me-security-delete-pk = Supprimer la clé d'accès ?
 me-security-yesdel = oui, supprimer
+me-security-dbsc-title = Sessions liées à l'appareil
+me-security-browser-protected = <b>Ce navigateur est protégé.</b> Sa session est liée à cet appareil.
+me-security-browser-unprotected = <b>Ce navigateur n'est pas protégé.</b> Il ne prend peut-être pas en charge les sessions liées à l'appareil. Les navigateurs qui les prennent en charge sont protégés automatiquement.
+me-security-browser-expires = Vous devrez vous reconnecter à {$time}.
+me-security-this-browser = Ce navigateur
+me-security-session-details = Connecté le {$created}, dernière utilisation : {$last_used}
+me-security-browser-on = {$browser} sur {$os}
+me-security-unknown-browser = Navigateur inconnu
+me-security-devices-listed = Seuls les navigateurs protégés sont listés ici.
+me-security-devices-none = Seuls les navigateurs protégés sont listés ici, et vous n'êtes connecté sur aucun d'entre eux.
+me-security-sessions-failed = Impossible de charger vos appareils. Veuillez recharger la page pour réessayer.
+me-security-require-label = Exiger les sessions liées à l'appareil :
+me-security-require = Cela signifie que si vous vous connectez avec un navigateur qui ne peut pas être protégé, votre session sera limitée à quelques minutes, puis vous devrez vous reconnecter. Cela désactive aussi l'accès à votre compte par les applications tierces et MCP. À n'activer que si vous utilisez toujours Coggle sur des appareils compatibles.
+me-security-require-confirm = Lorsque vous activez cette option :
+me-security-require-confirm-others = Vous serez déconnecté de tous les autres navigateurs et appareils.
+me-security-require-confirm-apps = Coggle ne fonctionnera que dans le navigateur : MCP et toutes les autres applications connectées à votre compte cesseront de fonctionner, et ne pourront pas être reconnectées tant que cette option est activée.
+me-security-require-confirm-unsupported = Les navigateurs sans sessions liées à l'appareil (actuellement Safari, Firefox, et Chrome sur certaines plateformes) vous demanderont de vous connecter toutes les 10 minutes.
+me-security-require-confirm-this = <b>Ce navigateur n'est pas protégé</b>, il sera donc déconnecté 10 minutes après votre dernière connexion.
+me-security-require-turn-on = Activer
+me-security-require-cancel = Annuler
+me-security-require-reauth = Pour cela, vous devez vous être connecté récemment. Veuillez <a data-l10n-name='signin'>vous reconnecter</a>.
+me-security-require-off-note = Si cette option est désactivée, nous vous enverrons un e-mail pour vous en informer.
+me-security-logout-others = Déconnecter uniquement les autres sessions
+me-security-logged-out-others = Vous avez été déconnecté de toutes vos autres sessions.
+me-security-request-failed = La requête a échoué, veuillez réessayer.
 
 # /me/appearance
 me-appearance-title = Apparence de l'Interface
@@ -624,6 +649,14 @@ readonly-warning = Vous ne pouvez pas modifier ce diagramme. <div data-l10n-name
 websocket-offline = Les modifications en temps réel sont indisponibles à cause du réseau. <a data-l10n-name='helpfix'>Plus d'informations</a>
 
 disconnect-warning = <b>Connexion perdue</b> : les modifications risquent de ne pas être enregistrées
+
+session-signed-out-signin = <b>Vous n'êtes plus connecté.</b> <a data-l10n-name='signin'>Reconnectez-vous</a> ou <a data-l10n-name='reload'>rechargez la page</a> pour continuer.
+session-signed-out-signin-unsaved = <b>Vous n'êtes plus connecté.</b> <a data-l10n-name='signin'>Reconnectez-vous</a> ou <a data-l10n-name='reload'>rechargez la page</a> pour continuer. Les modifications non enregistrées seront restaurées lorsque vous vous reconnecterez.
+session-signed-in = <b>Vous vous êtes connecté depuis l'ouverture de cette page.</b> <a data-l10n-name='reload'>Rechargez la page</a> pour continuer.
+session-other-account = <b>Vous êtes maintenant connecté à un autre compte.</b> <a data-l10n-name='reload'>Rechargez la page</a> pour basculer vers celui-ci.
+session-other-account-unsaved = <b>Vous êtes maintenant connecté à un autre compte.</b> <a data-l10n-name='reload'>Rechargez la page</a> pour basculer vers celui-ci. Les modifications non enregistrées seront restaurées lorsque vous vous reconnecterez.
+dbsc-unbound-banner = Ce navigateur ne prend pas en charge les sessions liées à l'appareil, vous devrez donc vous reconnecter toutes les 10 minutes. <a data-l10n-name='settings'>Paramètres de sécurité</a>
+dbsc-expiring-banner = Vous serez déconnecté dans moins de 2 minutes. <a data-l10n-name='signin'>Reconnectez-vous</a> pour continuer à travailler.
 
 banner-undo-warning = Plus rien à annuler !
 banner-redo-warning = Plus rien à refaire !
